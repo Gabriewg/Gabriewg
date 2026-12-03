@@ -65,22 +65,22 @@
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gabriewg&bg_color=ffffff&color=111111&line=111111&point=000000&area=true&area_color=9ca3af&hide_border=true&custom_title=Contribution%20Graph" width="95%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gabriewg&theme=default" width="95%" alt="Contributions, public repos and activity chart" />
 </p>
 
 <table align="center" border="0">
   <tr>
     <td align="center">
-      <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gabriewg&show_icons=true&count_private=true&bg_color=ffffff&title_color=111111&icon_color=111111&text_color=374151&border_color=d0d7de" />
+      <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gabriewg&theme=default" alt="GitHub stats" />
     </td>
     <td align="center">
-      <img height="170" src="https://streak-stats.demolab.com/?user=Gabriewg&theme=default&background=FFFFFF&border=D0D7DE&ring=111111&fire=111111&currStreakLabel=111111&currStreakNum=000000&sideNums=000000&sideLabels=57606A&dates=57606A" />
+      <img height="195" src="https://streak-stats.demolab.com/?user=Gabriewg&theme=default&background=FFFFFF&border=D0D7DE&ring=111111&fire=111111&currStreakLabel=111111&currStreakNum=000000&sideNums=000000&sideLabels=57606A&dates=57606A" alt="Contribution streak" />
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriewg&layout=compact&langs_count=8&bg_color=ffffff&title_color=111111&text_color=374151&border_color=d0d7de" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gabriewg&theme=default" alt="Top languages by repository" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9ca3af,100:111111&height=100&section=footer" width="100%" alt="" />
