@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:30363d&height=150&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:9ca3af&height=150&section=header" width="100%" alt="" />
 
 <h1>Hi, I'm Gabriel</h1>
 
@@ -9,7 +9,7 @@
 <h3 align="center">Backend Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1000&color=9CA3AF&center=true&vCenter=true&width=520&lines=Python+%7C+REST+APIs+%7C+Databases;Studying+Machine+Learning;Open+to+internships+and+junior+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1000&color=111111&center=true&vCenter=true&width=520&lines=Python+%7C+REST+APIs+%7C+Databases;Studying+Machine+Learning;Open+to+internships+and+junior+roles" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/d6c319af-e986-4a2f-ac09-3eaa1661fce0" width="100%" />
+      <img src="assets/caveira.gif" width="100%" alt="Animated pixel art skull with crossed bones" />
     </td>
   </tr>
 </table>
@@ -47,9 +47,9 @@
 <h2 align="center">Connect</h2>
 
 <p align="center">
-  <a href="https://github.com/Gabriewg"><img src="https://img.shields.io/badge/-GitHub-0d1117?style=for-the-badge&logo=github&logoColor=9CA3AF" /></a>
-  <a href="https://www.linkedin.com/in/gabriel-gomes-85a6a623a/"><img src="https://img.shields.io/badge/-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=9CA3AF" /></a>
-  <a href="mailto:gabrielsindelg@gmail.com"><img src="https://img.shields.io/badge/-Email-0d1117?style=for-the-badge&logo=gmail&logoColor=9CA3AF" /></a>
+  <a href="https://github.com/Gabriewg"><img src="https://img.shields.io/badge/-GitHub-111111?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
+  <a href="https://www.linkedin.com/in/gabriel-gomes-85a6a623a/"><img src="https://img.shields.io/badge/-LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff" /></a>
+  <a href="mailto:gabrielsindelg@gmail.com"><img src="https://img.shields.io/badge/-Email-111111?style=for-the-badge&logo=gmail&logoColor=ffffff" /></a>
 </p>
 
 ---
@@ -57,7 +57,7 @@
 <h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,html,css,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,html,css,git,github,vscode&theme=light" />
 </p>
 
 ---
@@ -65,22 +65,22 @@
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gabriewg&bg_color=0d1117&color=9ca3af&line=9ca3af&point=ffffff&area=true&area_color=6e7681&hide_border=true&custom_title=Contribution%20Graph" width="95%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gabriewg&bg_color=ffffff&color=111111&line=111111&point=000000&area=true&area_color=9ca3af&hide_border=true&custom_title=Contribution%20Graph" width="95%" />
 </p>
 
 <table align="center" border="0">
   <tr>
     <td align="center">
-      <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gabriewg&show_icons=true&count_private=true&bg_color=0d1117&title_color=9ca3af&icon_color=9ca3af&text_color=c9d1d9&border_color=30363d" />
+      <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gabriewg&show_icons=true&count_private=true&bg_color=ffffff&title_color=111111&icon_color=111111&text_color=374151&border_color=d0d7de" />
     </td>
     <td align="center">
-      <img height="170" src="https://streak-stats.demolab.com/?user=Gabriewg&theme=dark&background=0D1117&border=30363D&ring=9CA3AF&fire=9CA3AF&currStreakLabel=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E" />
+      <img height="170" src="https://streak-stats.demolab.com/?user=Gabriewg&theme=default&background=FFFFFF&border=D0D7DE&ring=111111&fire=111111&currStreakLabel=111111&currStreakNum=000000&sideNums=000000&sideLabels=57606A&dates=57606A" />
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriewg&layout=compact&langs_count=8&bg_color=0d1117&title_color=9ca3af&text_color=c9d1d9&border_color=30363d" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriewg&layout=compact&langs_count=8&bg_color=ffffff&title_color=111111&text_color=374151&border_color=d0d7de" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363d,100:0d1117&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9ca3af,100:111111&height=100&section=footer" width="100%" alt="" />
