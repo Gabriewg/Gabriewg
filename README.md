@@ -46,38 +46,30 @@
 <h2 align="center">Technologies</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PYTHON-000000?style=flat-square&logo=python&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/TYPESCRIPT-000000?style=flat-square&logo=typescript&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=flat-square&logo=javascript&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/REACT-000000?style=flat-square&logo=react&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/GIT-000000?style=flat-square&logo=git&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/VS%20CODE-000000?style=flat-square&logo=visualstudiocode&logoColor=ffffff" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,html,css,git,github,vscode&theme=dark" alt="Technologies" />
 </p>
 
 <br/>
 
 <h2 align="center">Statistics</h2>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gabriewg&theme=dark" width="95%" alt="Contributions, public repos and activity chart" />
+</p>
+
 <table align="center" border="0">
   <tr>
     <td align="center">
-      <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gabriewg&show_icons=true&hide_border=false&bg_color=000000&border_color=ffffff&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&rank_icon=github&custom_title=Gabriel's%20GitHub%20Stats" alt="GitHub stats" />
+      <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gabriewg&theme=dark" alt="GitHub stats" />
     </td>
     <td align="center">
-      <img height="170" src="https://streak-stats.demolab.com/?user=Gabriewg&theme=dark&background=000000&border=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=D1D5DB&dates=9CA3AF" alt="Contribution streak" />
+      <img height="195" src="https://streak-stats.demolab.com/?user=Gabriewg&theme=dark&background=000000&border=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=D1D5DB&dates=9CA3AF" alt="Contribution streak" />
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriewg&layout=compact&hide_border=false&bg_color=000000&border_color=ffffff&title_color=ffffff&text_color=ffffff&custom_title=Top%20Languages" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gabriewg&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=9ca3af&hide_border=false&custom_title=Gabriel's%20Contribution%20Graph" alt="Contribution graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gabriewg&theme=dark" alt="Top languages by repository" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9ca3af,50:1f2937,100:000000&height=100&section=footer" width="100%" alt="" />
