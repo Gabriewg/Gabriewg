@@ -32,7 +32,7 @@
         My goal is simple: write clean code, ship reliable software and grow into a backend engineer who builds systems that last.
       </p>
       <p>
-        <b>Open to internships and junior roles.</b>
+        <b>Open to internships.</b>
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
