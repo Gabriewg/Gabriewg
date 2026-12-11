@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1f2937,100:9ca3af&height=200&section=header&text=Welcome%20to%20Gabriel's%20GitHub%20%3C%2F%3E&fontColor=ffffff&fontSize=34&fontAlignY=40&desc=Backend%20Developer&descSize=16&descAlignY=62&descColor=d1d5db" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:171717,100:404040&height=230&section=header&text=Gabriel%20Gomes&fontColor=ffffff&fontSize=60&fontAlignY=40&animation=fadeIn&desc=Backend%20Developer%20%7C%20Python%20%E2%80%A2%20REST%20APIs%20%E2%80%A2%20Databases&descSize=18&descAlignY=62&descColor=d1d5db" width="100%" alt="Gabriel Gomes - Backend Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1000&color=9CA3AF&center=true&vCenter=true&width=520&lines=Python+%7C+REST+APIs+%7C+Databases;Studying+Machine+Learning;Open+to+internships+and+junior+roles" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1000&color=9CA3AF&center=true&vCenter=true&width=760&lines=Creator+of+the+open+source+Poltergeist;Studying+Machine+Learning;Building+clean+and+reliable+backends;Open+to+internships" alt="Typing SVG" />
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/Gabriewg"><img src="https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=ffffff" /></a>
-<a href="https://www.linkedin.com/in/gabriel-gomes-85a6a623a/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=ffffff" /></a>
-<a href="mailto:gabrielsindelg@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=flat-square&logo=gmail&logoColor=ffffff" /></a>
+<a href="https://github.com/Gabriewg"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
+<a href="https://www.linkedin.com/in/gabriel-gomes-85a6a623a/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=ffffff" /></a>
+<a href="mailto:gabrielsindelg@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=ffffff" /></a>
 
 </div>
 
@@ -43,6 +43,22 @@
 
 <br/>
 
+<h2 align="center">Featured project</h2>
+
+<p align="center">
+  <a href="https://github.com/Gabriewg/Poltergeist">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabriewg&repo=Poltergeist&theme=dark&bg_color=000000&border_color=374151&title_color=ffffff&icon_color=9ca3af&text_color=d1d5db&hide_border=false" alt="Poltergeist repository card" />
+  </a>
+</p>
+
+<p align="center">
+  I'm the creator of <b>Poltergeist</b>, an open source app that lets you control your computer from your phone.<br/>
+  It's free, doesn't depend on any paid service, and gives you access to your files from anywhere.<br/>
+  I keep working on it directly and simply: small steps, clean code, real use.
+</p>
+
+<br/>
+
 <h2 align="center">Technologies</h2>
 
 <p align="center">
@@ -69,7 +85,7 @@
 </table>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gabriewg&theme=dark" alt="Top languages by repository" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gabriewg&bg_color=000000&color=9ca3af&line=ffffff&point=ffffff&area=true&area_color=1f2937&hide_border=true" width="95%" alt="Contribution activity graph" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9ca3af,50:1f2937,100:000000&height=100&section=footer" width="100%" alt="" />
